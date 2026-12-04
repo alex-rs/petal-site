@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f1f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141215" media="(prefers-color-scheme: dark)">
+<title>Petal: a fast, native desktop client for Trilium Notes</title>
+<meta name="description" content="Petal is a fast, native, keyboard-first desktop client for Trilium Notes. It keeps a copy of your notes on your computer, so they open instantly and work offline.">
+<link rel="icon" href="img/petal.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/google-sans-flex-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#top" aria-label="Petal, back to top">
+      <img src="img/petal.svg" width="28" height="28" alt="">
+      <span>Petal</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#keys">Keys</a>
+      <a href="#safety">Safety</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="pill"><span class="dot" aria-hidden="true"></span>Not released yet · Linux first</p>
+      <h1>Petal</h1>
+      <p class="pitch">A fast, native, keyboard-first desktop client for Trilium Notes.</p>
+      <p class="lede">Petal keeps a full copy of your notes on your computer, so they open instantly, search in milliseconds and stay readable with no connection. Edits wait their turn and upload when the server answers.</p>
+      <p class="actions">
+        <a class="btn primary" href="#status">See what's next</a>
+        <a class="btn" href="#features">Look around</a>
+      </p>
+    </div>
+    <figure class="shot hero-shot">
+      <picture>
+        <source srcset="img/main-dark.webp" media="(prefers-color-scheme: dark)">
+        <img src="img/main-light.webp" width="1280" height="828" fetchpriority="high" alt="Petal's main window. A tree of notes on the left; on the right, a note called Tomato plan with labels, a checklist, a code block, a tip callout, a table and an outline of its headings.">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<section id="why" aria-labelledby="why-h">
+  <div class="wrap">
+    <h2 id="why-h">Why Petal</h2>
+    <p class="section-lede">Trilium is a great place to keep notes. Petal is a quicker way to read, find and edit them.</p>
+    <div class="cards three">
+      <article class="card">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        <h3>Fast</h3>
+        <p>Native Rust with GPUI, the UI framework behind the Zed editor. Every read comes from the copy on your computer, so there are no spinners: opening a note, the tree, the quick switcher and search never wait on the network.</p>
+      </article>
+      <article class="card">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18" cy="17" r="2"/></svg>
+        <h3>Works offline</h3>
+        <p>Petal keeps your notes in a local SQLite database. With no connection you can still read, search and edit. Changes queue up and upload when the server is back; the title bar says where things stand.</p>
+      </article>
+      <article class="card">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        <h3>Safe editing</h3>
+        <p>A note is only editable when Petal can prove that saving it changes nothing you didn't touch. If the server changed a note while you edited it, both versions are kept.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="features" aria-labelledby="features-h">
+  <div class="wrap">
+    <h2 id="features-h">What it does</h2>
+    <p class="section-lede">All of these work today on the built-in demo notes and against a real Trilium server.</p>
+
+    <div class="features">
+      <article class="feature">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/note-image-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/note-image-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="A note with a picture of three tomatoes, a caption under it, and an outline of the note's headings on the right with the current section marked.">
+          </picture>
+        </figure>
+        <h3>Notes drawn natively</h3>
+        <p>Headings, tables, code blocks, to-do lists, callouts, quotes and images, with an outline of the headings beside long notes. Images are downloaded once and shown from your computer, also offline. Images from the web are never loaded.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <img src="img/switcher-light.webp" width="1280" height="828" loading="lazy" decoding="async" alt="The quick switcher open over a note, with “tomat” typed and two matching notes listed with their paths.">
+        </figure>
+        <h3>Quick switcher</h3>
+        <p>Ctrl+K and a few letters take you to any note. The search is fuzzy and ignores accents, so <span lang="sr-Latn">zivot</span> finds <span lang="sr-Latn">život</span>. Ctrl+Enter creates the note you typed if it doesn't exist yet.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/search-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/search-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="Search results for “seed”: three notes with their paths and the matching words highlighted in short snippets.">
+          </picture>
+        </figure>
+        <h3>Full-text search</h3>
+        <p>Titles and text, “exact words”, #labels and <span class="nowrap">-excluded</span> words, run on your computer. Narrow it to one part of the tree or to titles only. Saved searches run locally when the local copy can answer them.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/find-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/find-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="Find in note: the word “soil” typed in a small bar at the top right, “1 of 4” beside it, and the matches marked in the note.">
+          </picture>
+        </figure>
+        <h3>Find in the note</h3>
+        <p>Ctrl+F marks every match in the open note, with Enter and Shift+Enter to step through them. Opening a search result turns find on, so you land on the words you looked for.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/editor-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/editor-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="The same note open for editing as Markdown: headings with ## markers, a checklist, a fenced code block, a tip and a table, with a Done button at the top.">
+          </picture>
+        </figure>
+        <h3>Edit as Markdown</h3>
+        <p>Ctrl+E turns a note into plain Markdown and back. Bold, italic, lists, indenting and undo work as you'd expect, and typing <code>[[</code> links another note. Edits save on their own.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <img src="img/conflict-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="A note with an amber banner: “This note changed on the server while you were editing. Both versions are kept; nothing was overwritten.” Below it, the actions Compare, Keep server version and Save mine as a copy.">
+        </figure>
+        <h3>Conflicts that keep both</h3>
+        <p>If someone changed a note on the server while you edited it, Petal says so and keeps both versions. Compare them, keep the server's, use yours, or save yours as a copy.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <img src="img/delete-dialog-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="A dialog asking “Delete Garden?”, explaining that it has 2 notes inside, that 1 other note is also in another place and stays there, with Cancel and Delete 3 notes buttons.">
+        </figure>
+        <h3>Organise, with undo</h3>
+        <p>Create, rename, move and reorder notes from the keyboard. Delete says exactly what goes with it, handles notes that live in more than one place, and can be undone.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/shortcuts-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/shortcuts-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="The keyboard shortcuts overlay: a filter field and lists of shortcuts grouped under Anywhere, Reading, Editing and Search.">
+          </picture>
+        </figure>
+        <h3>Every key in one place</h3>
+        <p>F1 lists every shortcut, with a filter. The command palette (Ctrl+Shift+P) runs any command by name and tells you in plain words when one can't run here.</p>
+      </article>
+    </div>
+
+    <h3 class="also-h">Also in the box</h3>
+    <ul class="also">
+      <li><strong>Backlinks.</strong> A “Linked from” section at the end of each note shows which notes link to it, with the sentence around the link.</li>
+      <li><strong>Today's note.</strong> Alt+T opens the note for today.</li>
+      <li><strong>History.</strong> Back and forward through the notes you opened, and Back from a note returns you to your search results.</li>
+      <li><strong>Light and dark.</strong> Follows your system, or pick one.</li>
+      <li><strong>Text size.</strong> Make note text bigger or smaller without changing the rest of the window.</li>
+      <li><strong>Read-only mode.</strong> Start Petal with <code>--read-only</code> and it changes nothing, only downloads.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="keys" aria-labelledby="keys-h">
+  <div class="wrap split">
+    <div>
+      <h2 id="keys-h">Keyboard first</h2>
+      <p class="section-lede">Everything has a key, and everything can also be reached with the mouse. These are the ones you'll use most.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="keys">
+        <caption class="sr-only">Most used keyboard shortcuts</caption>
+        <thead><tr><th scope="col">What</th><th scope="col">Keys</th></tr></thead>
+        <tbody>
+          <tr><td>Quick switcher</td><td><kbd>Ctrl</kbd>+<kbd>K</kbd></td></tr>
+          <tr><td>Search all notes</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd></td></tr>
+          <tr><td>Find in the note</td><td><kbd>Ctrl</kbd>+<kbd>F</kbd></td></tr>
+          <tr><td>Command palette</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd></td></tr>
+          <tr><td>Edit, done</td><td><kbd>Ctrl</kbd>+<kbd>E</kbd></td></tr>
+          <tr><td>Link to a note (while editing)</td><td><kbd>[[</kbd></td></tr>
+          <tr><td>New note inside, after</td><td><kbd>Ctrl</kbd>+<kbd>N</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd></td></tr>
+          <tr><td>Rename</td><td><kbd>F2</kbd></td></tr>
+          <tr><td>Move to…</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd></td></tr>
+          <tr><td>Notes that link here</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd></td></tr>
+          <tr><td>Today's note</td><td><kbd>Alt</kbd>+<kbd>T</kbd></td></tr>
+          <tr><td>Back, forward</td><td><kbd>Alt</kbd>+<kbd>Left</kbd>, <kbd>Alt</kbd>+<kbd>Right</kbd></td></tr>
+          <tr><td>Sync now</td><td><kbd>F5</kbd></td></tr>
+          <tr><td>Every shortcut</td><td><kbd>F1</kbd></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="safety" aria-labelledby="safety-h">
+  <div class="wrap">
+    <h2 id="safety-h">How your notes stay safe</h2>
+    <p class="section-lede">Your Trilium server stays the source of truth. Petal is built so that it can't quietly damage a note.</p>
+    <ol class="safety">
+      <li>
+        <h3>A copy on your computer</h3>
+        <p>Petal downloads your notes into a local database and reads only from there. If the server is down or you're offline, you can still read and search everything Petal has downloaded.</p>
+      </li>
+      <li>
+        <h3>Edit only what can be saved exactly</h3>
+        <p>Trilium stores notes as HTML; Petal lets you edit them as Markdown. Before it lets you edit a note, Petal converts it to Markdown and back and checks that the result is identical. If anything would change that you didn't edit, the note stays read-only, says why in plain words and offers to open it in Trilium.</p>
+      </li>
+      <li>
+        <h3>Conflicts never overwrite the server</h3>
+        <p>If a note changed on the server while you were editing, nothing is overwritten. You choose: keep the server's version, use yours, or save yours as a copy. Before yours replaces the server's, Trilium is asked to keep a revision of the old one.</p>
+      </li>
+      <li>
+        <h3>Deletes ask first and can be undone</h3>
+        <p>Delete says what goes with the note before anything happens. Undo brings it back, and Trilium keeps deleted notes for a while too.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="speed" aria-labelledby="speed-h">
+  <div class="wrap">
+    <h2 id="speed-h">How fast</h2>
+    <p class="section-lede">Measured on a test set of 20,000 notes with a release build.</p>
+    <dl class="stats">
+      <div class="stat"><dt>Quick switcher, per keystroke</dt><dd><span class="num">~7</span> ms</dd></div>
+      <div class="stat"><dt>Opening a 300 KB note</dt><dd><span class="num">~29</span> ms</dd></div>
+      <div class="stat"><dt>Scrolling, per frame</dt><dd><span class="num">~3</span> ms</dd></div>
+      <div class="stat"><dt>Title search</dt><dd><span class="num">~1.5</span> ms</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="status" aria-labelledby="status-h">
+  <div class="wrap split">
+    <div>
+      <h2 id="status-h">Status</h2>
+      <p class="section-lede">Petal is not released yet. It runs on Linux first; other systems may follow. There is no download yet: this page will have one when there is.</p>
+    </div>
+    <div class="panel">
+      <h3>Coming next</h3>
+      <ol class="next">
+        <li><strong>Editing labels and relations</strong> from the note itself, with the same conflict checks as text.</li>
+        <li><strong>Collapsible headings</strong>, so long notes can be folded section by section.</li>
+        <li><strong>Quick capture from the shell</strong>: send a line of text to Petal from a terminal without switching windows.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h">Questions</h2>
+    <div class="faq">
+      <details open>
+        <summary>What do I need?</summary>
+        <p>A Trilium Notes (TriliumNext) server you can reach, and an ETAPI token for it. In Trilium, open Options, then ETAPI, and create a new token. On first start Petal asks for the server address and the token, checks both, and tells you in plain words if something is wrong.</p>
+      </details>
+      <details>
+        <summary>Which Trilium versions does it work with?</summary>
+        <p>Petal is tested with Trilium 0.108, and it understands the newer editor markup from 0.107 and 0.108.</p>
+      </details>
+      <details>
+        <summary>Does it replace Trilium's web app?</summary>
+        <p>No. Petal is for reading, finding and writing notes quickly. Some note types and settings are still handled in Trilium itself, and any note Petal can't edit offers to open there.</p>
+      </details>
+      <details>
+        <summary>Can it break my notes?</summary>
+        <p>It is built not to. It only lets you edit notes it can save back exactly, it never overwrites a newer version on the server, and deletes can be undone. See <a href="#safety">How your notes stay safe</a>. If you want to look without any risk, start it with <code>--read-only</code>.</p>
+      </details>
+      <details>
+        <summary>Where do my notes live?</summary>
+        <p>On your Trilium server, as before. Petal keeps a copy in a local database on your computer so it can work fast and offline. It talks only to the server you give it.</p>
+      </details>
+      <details>
+        <summary>Is it open source?</summary>
+        <p>The source is not public yet. It will be open-sourced later.</p>
+      </details>
+      <details>
+        <summary>Windows or macOS?</summary>
+        <p>Linux comes first. Other systems may come later; nothing is promised yet.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="brand small"><img src="img/petal.svg" width="20" height="20" alt=""><span>Petal</span></p>
+    <p>Not released yet. Source not public yet. Petal is an independent client and is not affiliated with the Trilium project.</p>
+    <p><a href="https://github.com/alex-rs">github.com/alex-rs</a></p>
+  </div>
+</footer>
+</body>
+</html>

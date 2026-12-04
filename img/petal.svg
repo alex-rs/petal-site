@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Petal</title>
+  <!-- Petal app icon: a three-petal trillium on a plum tile. Flat colours only. -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#7b4397"/>
+  <g transform="translate(128 136)">
+    <g fill="#8fd19e">
+      <path id="sepal" d="M0 8 C-17 30 -17 58 0 82 C17 58 17 30 0 8 Z"/>
+      <use href="#sepal" transform="rotate(120)"/>
+      <use href="#sepal" transform="rotate(240)"/>
+    </g>
+    <g fill="#fdfbfd" stroke="#7b4397" stroke-width="7" stroke-linejoin="round">
+      <path id="pet" d="M0 2 C-36 -16 -40 -66 0 -100 C40 -66 36 -16 0 2 Z"/>
+      <use href="#pet" transform="rotate(120)"/>
+      <use href="#pet" transform="rotate(240)"/>
+    </g>
+    <circle r="16" fill="#f5c04c" stroke="#7b4397" stroke-width="5"/>
+  </g>
+</svg>
