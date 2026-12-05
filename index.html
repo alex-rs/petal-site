@@ -51,7 +51,7 @@
     <figure class="shot hero-shot">
       <picture>
         <source srcset="img/main-dark.webp" media="(prefers-color-scheme: dark)">
-        <img src="img/main-light.webp" width="1440" height="868" fetchpriority="high" alt="Petal's main window. A tree of notes on the left; on the right, a note called Tomato plan with labels, a checklist, a code block, a tip callout, a table and an outline of its headings.">
+        <img src="img/main-light.webp" width="1440" height="868" fetchpriority="high" alt="Petal's main window. A tree of notes on the left; on the right, a note called Tomato plan with its labels, a Linked from and a History chip, a checklist, a code block, a tip callout, a table and an outline of its headings.">
       </picture>
     </figure>
   </div>
@@ -84,8 +84,9 @@
 <section id="features" aria-labelledby="features-h">
   <div class="wrap">
     <h2 id="features-h">What it does</h2>
-    <p class="section-lede">All of these work today on the built-in demo notes and against a real Trilium server.</p>
+    <p class="section-lede">All of these work today against a real Trilium server. The screenshots use Petal's built-in demo notes.</p>
 
+    <h3 class="group-h">Read and find</h3>
     <div class="features">
       <article class="feature">
         <figure class="shot">
@@ -94,18 +95,29 @@
             <img src="img/note-image-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="A note with a picture of three tomatoes, a caption under it, and an outline of the note's headings on the right with the current section marked.">
           </picture>
         </figure>
-        <h3>Notes drawn natively</h3>
+        <h4>Notes drawn natively</h4>
         <p>Headings, tables, code blocks, to-do lists, callouts, quotes and images, with an outline of the headings beside long notes. Images are downloaded once and shown from your computer, also offline. Images from the web are never loaded.</p>
       </article>
 
       <article class="feature">
         <figure class="shot">
           <picture>
-            <source srcset="img/switcher-dark.webp" media="(prefers-color-scheme: dark)">
-            <img src="img/switcher-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="The quick switcher open over a note, with “tomat” typed and matching notes listed with their paths, and an option to create a note called “tomat”.">
+            <source srcset="img/block-link-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/block-link-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="A note called Field guide with two headings, Gear and Weather, folded shut behind a chevron. The Food section is highlighted because a link to it was just followed, and the outline on the right shows the folded headings too.">
           </picture>
         </figure>
-        <h3>Quick switcher</h3>
+        <h4>Folded sections and block links</h4>
+        <p>Headings and collapsible blocks folded in Trilium stay folded here. Fold and unfold them with Z, a click on the chevron or the outline, without changing the note. A link to a block or a bookmark scrolls there, unfolds the way and briefly marks the target.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/switcher-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/switcher-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="The quick switcher open over a note, with “tomat” typed and matching notes listed with their paths, and an option to create a note called “tomat” inside Tomato plan.">
+          </picture>
+        </figure>
+        <h4>Quick switcher</h4>
         <p>Ctrl+K and a few letters take you to any note. The search is fuzzy and ignores accents, so cafe finds café. Ctrl+Enter creates the note you typed if it doesn't exist yet.</p>
       </article>
 
@@ -113,11 +125,22 @@
         <figure class="shot">
           <picture>
             <source srcset="img/search-dark.webp" media="(prefers-color-scheme: dark)">
-            <img src="img/search-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="Search results for “seed”: seven notes with their paths and the matching words highlighted in short snippets.">
+            <img src="img/search-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="Search results for “seed”: seven notes with their paths and the matching words highlighted in short snippets, under filters for titles and text, titles only, one part of the tree, archived notes, and a choice between Snippets and Excerpts.">
           </picture>
         </figure>
-        <h3>Full-text search</h3>
+        <h4>Full-text search</h4>
         <p>Titles and text, “exact words”, #labels and <span class="nowrap">-excluded</span> words, run on your computer. Narrow it to one part of the tree or to titles only. Saved searches run locally when the local copy can answer them.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/search-scan-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/search-scan-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="The same search for “seed” as excerpts: each note's title and path, then every matching line with the words highlighted, and a count of matches per note.">
+          </picture>
+        </figure>
+        <h4>Search and scan</h4>
+        <p>Alt+E switches the results from one snippet per note to every match with the lines around it, all notes in one scrolling list. Enter opens the note at that match, and Back returns to the same place in the list. It is for reading; nothing here edits.</p>
       </article>
 
       <article class="feature">
@@ -127,10 +150,13 @@
             <img src="img/find-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="Find in note: the word “soil” typed in a small bar at the top right, “1 of 4” beside it, and the matches marked in the note.">
           </picture>
         </figure>
-        <h3>Find in the note</h3>
+        <h4>Find in the note</h4>
         <p>Ctrl+F marks every match in the open note, with Enter and Shift+Enter to step through them. Opening a search result turns find on, so you land on the words you looked for.</p>
       </article>
+    </div>
 
+    <h3 class="group-h">Write and organise</h3>
+    <div class="features">
       <article class="feature">
         <figure class="shot">
           <picture>
@@ -138,19 +164,30 @@
             <img src="img/editor-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="The same note open for editing as Markdown: headings with ## markers, a checklist, a fenced code block, a tip and a table, with a Done button at the top.">
           </picture>
         </figure>
-        <h3>Edit as Markdown</h3>
+        <h4>Edit as Markdown</h4>
         <p>Ctrl+E turns a note into plain Markdown and back. Bold, italic, lists, indenting and undo work as you'd expect, and typing <code>[[</code> links another note. Edits save on their own.</p>
       </article>
 
       <article class="feature">
         <figure class="shot">
           <picture>
-            <source srcset="img/conflict-dark.webp" media="(prefers-color-scheme: dark)">
-            <img src="img/conflict-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="A note with an amber banner: “This note changed on the server while you were editing. Both versions are kept; nothing was overwritten.” Below it, the actions Compare, Keep server version and Save mine as a copy.">
+            <source srcset="img/attribute-editor-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/attribute-editor-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="A book note open with its attributes for editing: a row of label and relation chips with a field to add a new one and a hint about the syntax, and below it a form of fields such as Author, Pages, a Finished checkbox, a Format choice, dates, a web address, a colour and a list of tags.">
           </picture>
         </figure>
-        <h3>Conflicts that keep both</h3>
-        <p>If someone changed a note on the server while you edited it, Petal says so and keeps both versions. Compare them, keep the server's, use yours, or save yours as a copy.</p>
+        <h4>Labels, relations and fields</h4>
+        <p>Alt+A edits a note's attributes in Trilium's own syntax, with names suggested as you type and relation targets picked in the quick switcher. Change, remove with undo, reorder, or pass them to the notes below. Notes made from a template get a form, with a proper input for text, numbers, dates, checkboxes, choices, colours and links.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot window">
+          <picture>
+            <source srcset="img/capture-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/capture-light.webp" width="560" height="380" loading="lazy" decoding="async" alt="A small Quick capture window: a title, “Seed order for spring”, a line saying it saves under Home/Projects/Garden with the label todo, a Markdown text box, and Cancel and Save buttons.">
+          </picture>
+        </figure>
+        <h4>Quick capture</h4>
+        <p><code>petal capture "text"</code> saves a new note from a terminal or a script, under today's note, your #inbox or a parent you name; <code>--code</code> keeps piped command output as it is. <code>petal capture --ui</code> opens this window, for a shortcut you bind in your desktop, and <code>petal open</code> brings a note up in Petal. A capture is always a new note, so it can't conflict. With Petal closed it waits on your computer for the next upload.</p>
       </article>
 
       <article class="feature">
@@ -160,19 +197,55 @@
             <img src="img/delete-dialog-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="A dialog asking “Delete Garden?”, explaining that it has 3 notes inside, that 1 other note is also in another place and stays there, with Cancel and Delete 4 notes buttons.">
           </picture>
         </figure>
-        <h3>Organise, with undo</h3>
+        <h4>Organise, with undo</h4>
         <p>Create, rename, move and reorder notes from the keyboard. Delete says exactly what goes with it, handles notes that live in more than one place, and can be undone.</p>
       </article>
 
       <article class="feature">
         <figure class="shot">
           <picture>
-            <source srcset="img/shortcuts-dark.webp" media="(prefers-color-scheme: dark)">
-            <img src="img/shortcuts-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="The keyboard shortcuts overlay: a filter field and lists of shortcuts grouped under Anywhere, Reading, Editing and Search.">
+            <source srcset="img/pinned-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/pinned-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="The tree panel with a Pinned list under Today and Recent: four notes, including Inbox, Reading shelf and Tomato plan, which is open on the right.">
           </picture>
         </figure>
-        <h3>Every key in one place</h3>
+        <h4>Pinned notes</h4>
+        <p>Ctrl+D pins the open note, and Alt+1 to Alt+9 open the first nine. Pins are Trilium's own bookmarks, so a note pinned here shows in Trilium's bookmarks and the other way round, in the same order. Pinning works offline, and unpinning never touches the note itself.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/shortcuts-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/shortcuts-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="The keyboard shortcuts overlay: a filter field and lists of shortcuts grouped under Anywhere, Reading and Attributes.">
+          </picture>
+        </figure>
+        <h4>Every key in one place</h4>
         <p>F1 lists every shortcut, with a filter. The command palette (Ctrl+Shift+P) runs any command by name and tells you in plain words when one can't run here.</p>
+      </article>
+    </div>
+
+    <h3 class="group-h">When notes change</h3>
+    <div class="features">
+      <article class="feature">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/conflict-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/conflict-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="A note with an amber banner: “This note changed on the server while you were editing. Both versions are kept; nothing was overwritten.” Below it, the actions Compare, Keep server version and Save mine as a copy.">
+          </picture>
+        </figure>
+        <h4>Conflicts that keep both</h4>
+        <p>If someone changed a note on the server while you edited it, Petal says so and keeps both versions. Compare them, keep the server's, use yours, or save yours as a copy.</p>
+      </article>
+
+      <article class="feature">
+        <figure class="shot">
+          <picture>
+            <source srcset="img/history-compare-dark.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/history-compare-light.webp" width="1440" height="868" loading="lazy" decoding="async" alt="History of “Tomato plan”: two saved versions listed by date on the left, the chosen one side by side with the current text with the changed paragraphs marked, and Show this version and Restore this version buttons at the top.">
+          </picture>
+        </figure>
+        <h4>Revision history</h4>
+        <p>Alt+H lists the versions Trilium saved of a note, newest first. Read any of them, compare one with the current text, or restore it: Trilium keeps the current text as a revision first, so nothing is lost. The history comes from the server, so it needs a connection.</p>
       </article>
     </div>
 
@@ -180,7 +253,8 @@
     <ul class="also">
       <li><strong>Backlinks.</strong> A “Linked from” section at the end of each note shows which notes link to it, with the sentence around the link.</li>
       <li><strong>Today's note.</strong> Alt+T opens the note for today.</li>
-      <li><strong>History.</strong> Back and forward through the notes you opened, and Back from a note returns you to your search results.</li>
+      <li><strong>Back and forward.</strong> Through the notes you opened, and Back from a note returns you to your search results.</li>
+      <li><strong>Reading with the keyboard.</strong> Tab and Shift+Tab step through a note's links, checkboxes and code copy buttons; Enter uses them and Space ticks a box.</li>
       <li><strong>Light and dark.</strong> Follows your system, or pick one.</li>
       <li><strong>Text size.</strong> Make note text bigger or smaller without changing the rest of the window.</li>
       <li><strong>Read-only mode.</strong> Start Petal with <code>--read-only</code> and it changes nothing, only downloads.</li>
@@ -208,6 +282,11 @@
           <tr><td>New note inside, after</td><td><kbd>Ctrl</kbd>+<kbd>N</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>N</kbd></td></tr>
           <tr><td>Rename</td><td><kbd>F2</kbd></td></tr>
           <tr><td>Move to…</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd></td></tr>
+          <tr><td>Next link, checkbox or copy button</td><td><kbd>Tab</kbd>, <kbd>Shift</kbd>+<kbd>Tab</kbd></td></tr>
+          <tr><td>Fold, unfold all</td><td><kbd>Z</kbd>, <kbd>Shift</kbd>+<kbd>Z</kbd></td></tr>
+          <tr><td>Attributes, fields</td><td><kbd>Alt</kbd>+<kbd>A</kbd>, <kbd>Alt</kbd>+<kbd>F</kbd></td></tr>
+          <tr><td>Pin, open a pinned note</td><td><kbd>Ctrl</kbd>+<kbd>D</kbd>, <kbd>Alt</kbd>+<kbd>1</kbd>…<kbd>9</kbd></td></tr>
+          <tr><td>Revision history</td><td><kbd>Alt</kbd>+<kbd>H</kbd></td></tr>
           <tr><td>Notes that link here</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd></td></tr>
           <tr><td>Today's note</td><td><kbd>Alt</kbd>+<kbd>T</kbd></td></tr>
           <tr><td>Back, forward</td><td><kbd>Alt</kbd>+<kbd>Left</kbd>, <kbd>Alt</kbd>+<kbd>Right</kbd></td></tr>
@@ -266,9 +345,9 @@
     <div class="panel">
       <h3>Coming next</h3>
       <ol class="next">
-        <li><strong>Editing labels and relations</strong> from the note itself, with the same conflict checks as text.</li>
-        <li><strong>Collapsible headings</strong>, so long notes can be folded section by section.</li>
-        <li><strong>Quick capture from the shell</strong>: send a line of text to Petal from a terminal without switching windows.</li>
+        <li><strong>Drag and drop in the tree</strong>, to move notes with the mouse as well as the keyboard.</li>
+        <li><strong>Focus on one part of the tree</strong>, so the tree, the switcher and search show only that branch.</li>
+        <li><strong>New notes from a template</strong>, picked when you create the note.</li>
       </ol>
     </div>
   </div>

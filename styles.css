@@ -108,9 +108,9 @@ code {
   padding: 0.1em 0.4em;
 }
 
-h1, h2, h3 { font-weight: 500; letter-spacing: -0.01em; margin: 0; }
+h1, h2, h3, h4 { font-weight: 500; letter-spacing: -0.01em; margin: 0; }
 h2 { font-size: 1.75rem; line-height: 1.25; }
-h3 { font-size: 1.1rem; line-height: 1.35; }
+h3, h4 { font-size: 1.1rem; line-height: 1.35; }
 p { margin: 0; }
 
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
@@ -208,10 +208,12 @@ main > section + section { border-top: 1px solid var(--divider); }
   background: var(--panel); border-radius: var(--r-panel);
   padding: 12px 12px 24px;
 }
-.feature h3 { margin: 20px 12px 0; }
+.feature h4 { margin: 20px 12px 0; }
+.group-h { margin-top: 48px; font-size: 1.25rem; }
+.group-h + .features { margin-top: 20px; }
 .feature p { color: var(--muted); margin: 8px 12px 0; }
 
-.also-h { margin-top: 48px; }
+.also-h { margin-top: 48px; font-size: 1.25rem; }
 .also {
   list-style: none; padding: 0; margin: 16px 0 0;
   display: grid; gap: 12px 32px; grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -335,4 +337,9 @@ kbd {
 
 /* Screenshots share one frame shape (some captures are 1280×828, most 1440×868) */
 .feature .shot img { aspect-ratio: 1440 / 868; width: 100%; object-fit: cover; object-position: left top; }
+/* A small window (the 560×380 capture window): same frame, picture whole and centred */
+.feature .shot.window { aspect-ratio: 1440 / 868; display: grid; place-items: center; background: var(--panel-alt); }
+.feature .shot.window picture { display: contents; }
+.feature .shot.window img { aspect-ratio: auto; width: 62%; height: auto; border-radius: var(--r-field); box-shadow: 0 2px 12px rgb(0 0 0 / 0.18); }
 .nowrap { white-space: nowrap; }
+.feature code { white-space: nowrap; }
